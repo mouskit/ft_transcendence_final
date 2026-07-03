@@ -1,0 +1,5 @@
+dist/
+*.tsbuildinfo
+src/generated/
+keys/
+test-friends.ts
